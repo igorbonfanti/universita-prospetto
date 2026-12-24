@@ -1,6 +1,6 @@
 # Contesto completo — famiglia, vincoli, decisioni, correzioni
 
-Aggiornato al 6 ottobre 2026 (regole di ammissione riverificate sui siti ufficiali: vedi `docs/ricerche/2026-10-06-*.md`, che prevalgono sulle note del 5/10). Tutto ciò che segue è stato dichiarato da Igor o deriva dai documenti del repository; le voci marcate *(valutazione)* sono giudizi del consulente.
+Aggiornato al 24 dicembre 2026 (regole di ammissione riverificate sui siti ufficiali: vedi `docs/ricerche/2026-10-06-*.md`, che prevalgono sulle note del 5/10). Tutto ciò che segue è stato dichiarato da Igor o deriva dai documenti del repository; le voci marcate *(valutazione)* sono giudizi del consulente.
 
 ## La famiglia
 
@@ -18,6 +18,7 @@ Aggiornato al 6 ottobre 2026 (regole di ammissione riverificate sui siti ufficia
 - Interessi: economia e management, economia politica, data science, finanza, scienze politiche stile Sciences Po/PPE; la specializzazione la sceglierà durante gli studi.
 - **Preferisce un percorso all'estero**, in inglese, con esperienze internazionali; anche se ammessa, Bocconi non sarebbe la prima scelta.
 - Test Bocconi: primo tentativo il **24/9/2026** (ultima data utile per la Early), dopo preparazione iniziata a inizio settembre con poco materiale: **25/50**; difficoltà soprattutto di tempo (calcoli, grafici lunghi, comprensione più difficile degli esempi; ultime 6 domande a caso). Era stato prodotto un piano di studio in 4 fasi (~110-130 ore). **Al 5/10/2026 nessuna domanda di ammissione è stata inviata** (né Bocconi Early né altrove): il test del 24/9 è stato solo sostenuto. Corsi Bocconi di interesse: Management, Economia aziendale, Finance (e nel master: Economics, IPG, BAI, HEC–Bocconi).
+- **24/12/2026 (dichiarato da Igor): Francesca è stata ammessa a ESCP.** Prosegue con il **test Bocconi a gennaio** (sessione Winter), **ESADE** e **Rotterdam**. Da sapere: campus, condizioni e scadenza dell'offerta ESCP; quali corsi a Rotterdam.
 - Shortlist storica (lug-ago 2026): Bocconi, HEC Paris, Sciences Po, IE, ESADE, ESCP; poi allargata a Olanda (Rotterdam) e UK stile PPE (UK poi escluso per costi). Visita a Parigi prevista in autunno 2026.
 
 ### Marco — ingresso settembre 2028
@@ -69,6 +70,12 @@ Aggiornato al 6 ottobre 2026 (regole di ammissione riverificate sui siti ufficia
 - **22/10/2026 (2)**: decisioni di Igor: piano e report servono solo a lui e vanno tolti dalla home; vanno rifatti più semplici e autoaggiornanti, con profili e preferenze salvati su ogni dispositivo; liste di candidatura più lunghe perché test, essay e colloqui hanno esito incerto; i ragazzi possono tentare anche dove sembra improbo se se la sentono; servono a colpo d'occhio dove puntare ed esborso anno per anno e cumulato. Scelte: cruscotto come pagina privata su claude.ai (salvataggio condiviso tra dispositivi), tema Carta per tutte le pagine con interruttore chiaro/scuro, probabilità in fasce (alta, media, bassa, improba) con il motivo invece delle percentuali. Piano e report restano come archivio.
 - **13/11/2026 (2)**: siti KU Leuven di nuovo online (Igor chiede se il Business Engineering di Bruxelles era già inserito: sì). Verifica sulle pagine ufficiali: confermati requisiti, tre indirizzi e scadenza 1/7/2027; corretta la retta (1.194 €, non 835 €) e la scadenza di Engineering Technology (15/6, non 1/6); aggiunto il **Bachelor of Business Administration (Brussels)** in inglese, l'unico altro bachelor di economia in inglese di KU Leuven (guida a 84 corsi); in agenda fiera SRT a Milano il 17/11/2026 con un rappresentante KU Leuven, Bachelor's Fair a Bruxelles il 26/11, webinar sulle domande il 1/12.
 - **13/11/2026**: su richiesta di Igor entra la **Università di San Gallo (HSG)** con i cinque bachelor (BWL, VWL, BIA, BLE, BCS): due ricerche indipendenti sui siti ufficiali (unisg.ch, swissuniversities.ch), scheda nella guida (11ª su 28, punteggio 7,9; 83 corsi), sede sulla mappa, regole e costi nel cruscotto (ammissione unica: in lista ne entra un solo corso; BLE e BCS esclusi perché solo in tedesco). Nella rosa: Francesca "possibile" (Economics o Business Administration), Marco "ambiziosa" (Business Administration), Iacopo "possibile" (Economics).
+- **24/12/2026**: ammissione di Francesca a ESCP. Verifica sui siti ufficiali (24/12):
+  - **ESCP**: deposito 3.500 € scalato dalla retta, entro la data scritta nell'offerta; recesso con rimborso integrale entro 14 giorni da quando il contratto diventa vincolante, poi vale il contratto di iscrizione (da leggere prima di pagare). https://escp.eu/programmes/bachelor-in-management-BSc
+  - **Bocconi Winter 2027/28**: test possibile solo dal 2 al 21/1/2027 (piattaforma chiusa fino all'1/1), domande entro il 26/1 ore 15, esiti a metà marzo, immatricolazione entro fine marzo con prima rata di 3.540 €; rinuncia entro il **22/4/2027** con rimborso meno 250 €. Retta **17.700 €**. https://www.unibocconi.it/it/entrare-bocconi/corsi-di-laurea-triennale-e-giurisprudenza/ammissione/esiti-e-immatricolazione-2027-28 · …/ammissione/rimborso-della-prima-rata-acconto
+  - **ESADE**: domanda 180 €; test online una sola volta l'anno, date scelte dopo l'invio; risposta in almeno 3 settimane, 2-3 settimane per confermare; deposito 25% (~5.325 €) non rimborsabile se si sceglie un altro ateneo. https://www.esade.edu/bachelor/en/degrees/tuition-fees · …/admissions/admitted-students
+  - **Rotterdam**: IBEB dossier completo entro il 15/1/2027, IBA Studielink 15/1 e OLAF 31/1; graduatorie 15/4/2027.
+  - Nel cruscotto privato: esiti reali per corso (la sta tentando, ammessa, non ammessa); con un posto in mano la lista tiene solo candidature in corso e corsi del cuore; i corsi Bocconi non sono più trattati come tentativi indipendenti (graduatoria unica).
 
 ## Correzioni già fatte (non ripetere gli errori)
 
@@ -100,9 +107,11 @@ Aggiornato al 6 ottobre 2026 (regole di ammissione riverificate sui siti ufficia
 5. Bando Politecnico 2027/28: date del TOL anticipato e validità 2028/29.
 6. CAO 2027: bonus di matematica per il liceo scientifico.
 7. Delft, Maastricht, Tilburg, Eindhoven, Lovanio, Reims come "città vere": decisione dei ragazzi.
-8. Retta Bocconi 2027/28 e date di immatricolazione/rimborso 2027/28.
+8. ~~Retta Bocconi 2027/28 e date di immatricolazione/rimborso~~: pubblicate (17.700 €; rimborso Winter entro il 22/4/2027), verificate il 24/12/2026.
 9. **Preferenze dei ragazzi** da confermare nella scheda Preferenze dell'app (le iniziali sono ipotesi).
 10. **St. Gallen**: conferma scritta (admissions@unisg.ch, prima del 10/1/2027) che il quadriennale di Francesca è ammesso e se i crediti "other language" del major devono essere in tedesco; esistenza di un video-colloquio (le pagine si contraddicono); costo del test, posti, calendario 2027/28; tempo di viaggio Milano–San Gallo.
+11. **ESCP**: data limite dell'offerta, testo del contratto di iscrizione (rinuncia dopo i 14 giorni), conferma che l'offerta vale con il diploma quadriennale.
+12. **ESADE**: rimborso del deposito in caso di mancato diploma (le pagine si contraddicono).
 
 ## Prossimi passi ipotizzati
 
